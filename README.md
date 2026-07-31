@@ -5,6 +5,12 @@ This project analyzes pharmaceutical cold chain shipment data using **MySQL**, *
 
 The analysis focuses on shipment performance, carrier reliability, package effectiveness, regional performance, and operational metrics to support better logistics decisions.
 
+## 🌐 Live Dashboard
+
+🔗 **View the Interactive Dashboard**
+
+[https://lookerstudio.google.com/reporting/your-dashboard-link](https://datastudio.google.com/s/uqOrAv4Haa8)
+
 ## Business Objective
 
 - Monitor overall shipment performance.
